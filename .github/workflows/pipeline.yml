@@ -30,4 +30,5 @@ jobs:
       - name: End-to-end tests
         run: npm run test:e2e
       - name: Deploy to Render
+        if: ${{ github.event_name == 'push' }}
         run: curl --fail --silent --show-error --output /dev/null "${{ secrets.RENDER_DEPLOY_HOOK }}"
