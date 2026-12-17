@@ -7,10 +7,13 @@ const PORT = process.env.PORT || 5001
 app.use(express.static('dist'))
 
 app.get('/version', (req, res) => {
-  res.send('3')
+  res.send('4')
 })
 
+const healthCheckFailure = true
+
 app.get('/health', (req, res) => {
+  if (healthCheckFailure) throw new Error('simulated health check failure')
   res.send('ok')
 })
 
