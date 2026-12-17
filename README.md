@@ -14,7 +14,8 @@ Run `npm install` to install dependencies.
 
 ## Deployed app
 
-The app is available at [fs-cicd-ao22.onrender.com](https://fs-cicd-ao22.onrender.com).
+The Pokedex is deployed at [fs-pokedex-pipeline.onrender.com](https://fs-pokedex-pipeline.onrender.com).
+The app and its CI/CD pipeline are in [fs-pokedex-pipeline](https://github.com/Anh-Duy-Tran/fs-pokedex-pipeline).
 
 ## Contributing
 
