@@ -15,3 +15,7 @@ Run `npm install` to install dependencies.
 ## Deployed app
 
 The app is available at [fs-cicd-ao22.onrender.com](https://fs-cicd-ao22.onrender.com).
+
+## Contributing
+
+Please open a pull request before merging to `main`. GitHub Actions checks it.
