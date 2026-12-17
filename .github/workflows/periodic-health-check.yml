@@ -1,0 +1,21 @@
+name: Periodic health check
+
+on:
+  workflow_dispatch:
+    inputs:
+      health_url:
+        description: URL to check; change this only for a manual failure test
+        required: false
+        default: https://fs-cicd-ao22.onrender.com/health
+  schedule:
+    - cron: '0 8 * * *'
+
+jobs:
+  health_check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ping deployed service
+        env:
+          HEALTH_URL: ${{ inputs.health_url || 'https://fs-cicd-ao22.onrender.com/health' }}
+        run: curl --fail --silent --show-error --max-time 30 "$HEALTH_URL"
